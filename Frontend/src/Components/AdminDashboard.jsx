@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
-const BASE_URL = "https://d3bdu90tt1ccwq.cloudfront.net";
+const BASE_URL = "https://task-tracker-backend-palr.onrender.com";
 
 const STATUS_COLORS = {
   COMPLETED:   { bg: "#eaf3de", color: "#3b6d11", label: "Completed" },

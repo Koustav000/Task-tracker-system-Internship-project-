@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://d3bdu90tt1ccwq.cloudfront.net"
+    baseURL: "https://task-tracker-backend-palr.onrender.com"
 });
 
 // 🔐 Attach JWT token automatically

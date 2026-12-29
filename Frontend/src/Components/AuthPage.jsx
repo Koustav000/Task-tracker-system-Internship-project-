@@ -21,7 +21,7 @@ function AuthPage() {
         try {
             if (isLogin) {
                 // LOGIN
-                const res = await axios.post("https://d3bdu90tt1ccwq.cloudfront.net/api/login", {
+                const res = await axios.post("https://task-tracker-backend-palr.onrender.com/api/login", {
                     userName,
                     password
                 });
@@ -55,7 +55,7 @@ function AuthPage() {
                     return;
                 }
 
-                const res = await axios.post("https://d3bdu90tt1ccwq.cloudfront.net/api/register", {
+                const res = await axios.post("https://task-tracker-backend-palr.onrender.com/api/register", {
                     userName,
                     email,
                     password
