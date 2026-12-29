@@ -553,7 +553,7 @@ export default function AdminDashboard() {
       {/* Create Modal */}
       {showCreateModal && (
         <Modal title="Create New Task" onClose={() => setShowCreateModal(false)}>
-          <FormFields />
+          {FormFields()}
           <button onClick={handleCreateTask} style={{ ...primaryBtn, width: "100%", padding: "11px", fontSize: "15px" }}>
             Create Task
           </button>
@@ -563,7 +563,7 @@ export default function AdminDashboard() {
       {/* Edit Modal */}
       {showEditModal && (
         <Modal title="Edit Task" onClose={() => { setShowEditModal(false); setSelectedTask(null); }}>
-          <FormFields />
+          {FormFields()}
           <button onClick={handleEditTask} style={{ ...primaryBtn, width: "100%", padding: "11px", fontSize: "15px" }}>
             Save Changes
           </button>
